@@ -1,5 +1,7 @@
 # The critical window of preferential attachment without vertex growth
 
+The paper: [main.pdf](paper/main.pdf)
+
 Code for the paper "The critical window of preferential attachment without vertex growth" (Y. Shmalo).
 
 The paper source and PDF are in `paper/`.
