@@ -1,5 +1,7 @@
 # The critical window of preferential attachment without vertex growth
 
+Zenodo: [doi:10.5281/zenodo.24708024](https://doi.org/10.5281/zenodo.24708024) (all versions).
+
 The paper: [main.pdf](paper/main.pdf)
 
 Code for the paper "The critical window of preferential attachment without vertex growth" (Y. Shmalo).
